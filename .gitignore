@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.xlsx
+healing_log.jsonl
+test-results/
+mobile/apps/*.apk

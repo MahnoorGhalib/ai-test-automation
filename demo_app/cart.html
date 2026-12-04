@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart · Lumen Coffee Roasters (fictional demo)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body data-page="cart">
+  <header id="header"></header>
+  <main>
+    <h1>Your cart</h1>
+    <p data-testid="empty-cart">Your cart is empty.</p>
+    <table class="panel">
+      <thead><tr><th>Coffee</th><th>Qty</th><th>Price</th><th></th></tr></thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+    <p class="total">Total: <strong data-testid="cart-total"></strong></p>
+    <button data-testid="checkout">Checkout</button>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-test-automation"
+version = "0.1.0"
+description = "Web and mobile test automation: Playwright end-to-end tests with page objects, an AI test generator from user stories, a self-healing locator and an Appium example."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mahnoor Ghalib" }]
+dependencies = [
+  "playwright>=1.45",
+  "pytest>=8",
+  "langchain-core>=0.3",
+  "langchain-google-genai>=2.0",
+  "langchain-ollama>=0.2",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5"]
+mobile = ["Appium-Python-Client>=4.0"]
+
+[project.scripts]
+qa-demo-app = "qa_automation.server:main"
+qa-generate = "qa_automation.testgen:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

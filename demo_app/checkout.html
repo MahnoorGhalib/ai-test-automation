@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout · Lumen Coffee Roasters (fictional demo)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body data-page="checkout">
+  <header id="header"></header>
+  <main class="narrow">
+    <h1>Checkout</h1>
+    <p>Order total: <strong data-testid="checkout-total"></strong> <span class="muted">(demo, no payment)</span></p>
+    <form id="checkout-form" class="panel" novalidate>
+      <label for="name">Full name</label>
+      <input id="name" name="name" data-testid="name">
+      <p class="error" data-testid="error-name"></p>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" data-testid="email">
+      <p class="error" data-testid="error-email"></p>
+      <label for="address">Street and house number</label>
+      <input id="address" name="address" data-testid="address">
+      <p class="error" data-testid="error-address"></p>
+      <label for="zip">Postal code</label>
+      <input id="zip" name="zip" data-testid="zip" inputmode="numeric">
+      <p class="error" data-testid="error-zip"></p>
+      <button data-testid="place-order" type="submit">Place order</button>
+    </form>
+  </main>
+</body>
+</html>
